@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="34" viewBox="0 0 236 34" role="img" aria-label="Hi, I'm Reukix">
+  <style>
+    .txt {
+      font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.4px;
+    }
+    @keyframes glitch-a {
+      0%, 86%, 100% { transform: translate(0, 0); opacity: 0; }
+      88% { transform: translate(-2.2px, -0.8px); opacity: 0.75; }
+      90% { transform: translate(1.8px, 0.6px); opacity: 0.65; }
+      92% { transform: translate(-1px, 0); opacity: 0; }
+      95% { transform: translate(2px, -0.5px); opacity: 0.7; }
+      97% { transform: translate(0, 0); opacity: 0; }
+    }
+    @keyframes glitch-b {
+      0%, 86%, 100% { transform: translate(0, 0); opacity: 0; }
+      88% { transform: translate(2.2px, 0.8px); opacity: 0.75; }
+      90% { transform: translate(-1.8px, -0.6px); opacity: 0.65; }
+      92% { transform: translate(1px, 0); opacity: 0; }
+      95% { transform: translate(-2px, 0.5px); opacity: 0.7; }
+      97% { transform: translate(0, 0); opacity: 0; }
+    }
+    .ga { fill: #d95d39; animation: glitch-a 4.2s infinite; }
+    .gb { fill: #0284c7; animation: glitch-b 4.2s infinite; }
+    .main { fill: #16181d; }
+  </style>
+  <text x="1" y="25" class="txt ga">Hi, I'm Reukix</text>
+  <text x="1" y="25" class="txt gb">Hi, I'm Reukix</text>
+  <text x="1" y="25" class="txt main">Hi, I'm Reukix<tspan fill="#d95d39">.</tspan></text>
+</svg>

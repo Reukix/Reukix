@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="148" viewBox="0 0 188 148" role="img" aria-label="Telegram">
+  <defs>
+    <clipPath id="c"><rect x="0.5" y="0.5" width="187" height="147" rx="20" /></clipPath>
+    <linearGradient id="tg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#112233" />
+      <stop offset="100%" stop-color="#0f1924" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="188" height="148" fill="url(#tg)" />
+    <g transform="translate(20, 18)">
+      <circle cx="19" cy="19" r="18" fill="#38bdf8" fill-opacity="0.15" />
+      <path d="M11.5 19.6l13.8-5.5c.6-.2 1.2.2 1.1.9l-2.3 11.1c-.1.7-.9 1-1.5.6l-4.1-3-2.1 1.9c-.3.3-.7.2-.8-.2l-.5-3.9 7.9-7-9.6 5.8-1.9-.7c-.7-.2-.7-1.2 0-1.5z" fill="#38bdf8" />
+    </g>
+    <text x="168" y="34" text-anchor="end" font-family='-apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Segoe UI", sans-serif' font-size="16" fill="#38bdf8">↗</text>
+
+    <text x="20" y="96" font-family='-apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Segoe UI", sans-serif' font-size="20" font-weight="700" letter-spacing="-0.4" fill="#f0f4f8">Telegram</text>
+    <text x="20" y="118" font-family='ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace' font-size="11.5" fill="#9aa4b2">t.me/Reukix</text>
+  </g>
+  <rect x="0.5" y="0.5" width="187" height="147" rx="20" fill="none" stroke="#1f4263" stroke-width="1" />
+</svg>

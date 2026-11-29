@@ -1,0 +1,64 @@
+name: Update Profile
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/scripts/update_bento.py"
+      - ".github/workflows/update.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  bento:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Regenerate Bento SVG tiles with live GitHub stats
+        env:
+          GITHUB_USER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/update_bento.py
+
+      - name: Commit updated Bento tiles if changed
+        run: |
+          git config user.name "Reukix"
+          git config user.email "reukix@gmail.com"
+          git add assets/bento/*.svg
+          git diff --cached --quiet || git commit -m "Update bento stats [skip ci]"
+          git push
+
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Coral Snake SVG (Light & Dark)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?palette=github-light&color_snake=#d95d39&color_dots=#eef1f4,#f8d6c9,#eca48a,#de7854,#bf4a27
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#ff7b54&color_dots=#161b22,#4a2219,#7d3726,#b84f34,#ff7b54
+
+      - name: Push Snake SVG to output branch
+        env:
+          PUSH_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          cd dist
+          git init -b output
+          git config user.name "Reukix"
+          git config user.email "reukix@gmail.com"
+          git add github-snake.svg github-snake-dark.svg
+          git commit -m "Update contribution snake"
+          git push --force "https://x-access-token:${PUSH_TOKEN}@github.com/${{ github.repository }}.git" output:output
