@@ -8,9 +8,9 @@
 </h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Reukix&show_icons=true&include_all_commits=true&count_private=true&hide_title=true&hide_border=true&hide=issues&bg_color=00000000&text_color=c9d1d9&icon_color=ff7b54&ring_color=ff7b54" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Reukix&show_icons=true&include_all_commits=true&count_private=true&hide_title=true&hide_border=true&hide=issues&bg_color=00000000&text_color=3d444d&icon_color=d95d39&ring_color=d95d39" />
-  <img align="right" width="380" src="https://github-stats-extended.vercel.app/api?username=Reukix&show_icons=true&include_all_commits=true&count_private=true&hide_title=true&hide_border=true&hide=issues&bg_color=00000000&text_color=3d444d&icon_color=d95d39&ring_color=d95d39" alt="Reukix GitHub Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento/rank-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/bento/rank-light.svg" />
+  <img align="right" width="380" src="./assets/bento/rank-light.svg" alt="Reukix GitHub Stats" />
 </picture>
 
 Indie developer crafting native macOS / iOS & network tools.<br />

@@ -29,6 +29,22 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
         run: python3 .github/scripts/update_bento.py
 
+      - name: Generate dark rank stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: "username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&count_private=true&hide_title=true&hide_border=true&hide=issues&bg_color=00000000&text_color=c9d1d9&icon_color=ff7b54&ring_color=ff7b54"
+          path: assets/bento/rank-dark.svg
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Generate light rank stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: "username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&count_private=true&hide_title=true&hide_border=true&hide=issues&bg_color=00000000&text_color=3d444d&icon_color=d95d39&ring_color=d95d39"
+          path: assets/bento/rank-light.svg
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+
       - name: Commit updated Bento tiles if changed
         run: |
           git config user.name "Reukix"
