@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">𝙔𝙪𝙠𝙞&#39;s GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 5292, Total Commits  : 1017, Total PRs: 21, Contributed to (last year): 4</desc>
+        <desc id="descId">Total Stars Earned: 5358, Total Commits  : 1032, Total PRs: 21, Contributed to (last year): 4</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 110.40442228999753;
+        stroke-dashoffset: 110.16907843610136;
       }
     }
   
@@ -155,7 +155,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >5.3k</text>
+      >5.4k</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
