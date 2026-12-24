@@ -7,16 +7,16 @@
     <rect width="286" height="148" fill="#11141b" />
     <text x="22" y="30" font-family='ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace' font-size="10.2" font-weight="600" letter-spacing="1" fill="#6e7887">GITHUB METRICS</text>
 
-    <text x="22" y="66" font-family='-apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Segoe UI", sans-serif' font-size="30" font-weight="700" letter-spacing="-0.8" fill="#f0f4f8">5,971</text>
+    <text x="22" y="66" font-family='-apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Segoe UI", sans-serif' font-size="30" font-weight="700" letter-spacing="-0.8" fill="#f0f4f8">6,330</text>
     <text x="114" y="64" font-family='ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace' font-size="11.2" fill="#ff7b54">★ stars</text>
 
-    <text x="22" y="91" font-family='ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace' font-size="11.2" fill="#9aa4b2"><tspan font-weight="700" fill="#f0f4f8">341</tspan> commits</text>
-    <text x="134" y="91" font-family='ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace' font-size="11.2" fill="#9aa4b2"><tspan font-weight="700" fill="#f0f4f8">372</tspan> followers</text>
+    <text x="22" y="91" font-family='ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace' font-size="11.2" fill="#9aa4b2"><tspan font-weight="700" fill="#f0f4f8">347</tspan> commits</text>
+    <text x="134" y="91" font-family='ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace' font-size="11.2" fill="#9aa4b2"><tspan font-weight="700" fill="#f0f4f8">384</tspan> followers</text>
 
     <g transform="translate(22, 107)" clip-path="url(#bar)">
-      <rect x="0.0" y="0" width="185.4" height="6.5" fill="#F05138" /><rect x="185.4" y="0" width="15.0" height="6.5" fill="#F1E05A" /><rect x="200.4" y="0" width="14.0" height="6.5" fill="#3178C6" /><rect x="214.4" y="0" width="7.3" height="6.5" fill="#6866FB" /><rect x="221.7" y="0" width="20.3" height="6.5" fill="#89E051" />
+      <rect x="0.0" y="0" width="175.4" height="6.5" fill="#F05138" /><rect x="175.4" y="0" width="16.9" height="6.5" fill="#F1E05A" /><rect x="192.4" y="0" width="13.3" height="6.5" fill="#3178C6" /><rect x="205.7" y="0" width="13.1" height="6.5" fill="#00ADD8" /><rect x="218.8" y="0" width="23.0" height="6.5" fill="#89E051" />
     </g>
-    <circle cx="22" cy="128" r="3" fill="#F05138" /><text x="29" y="131.5" font-family='ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace' font-size="10" fill="#6e7887">Swift 77%</text><circle cx="104" cy="128" r="3" fill="#F1E05A" /><text x="111" y="131.5" font-family='ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace' font-size="10" fill="#6e7887">JS 6%</text><circle cx="186" cy="128" r="3" fill="#3178C6" /><text x="193" y="131.5" font-family='ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace' font-size="10" fill="#6e7887">TS 6%</text>
+    <circle cx="22" cy="128" r="3" fill="#F05138" /><text x="29" y="131.5" font-family='ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace' font-size="10" fill="#6e7887">Swift 72%</text><circle cx="104" cy="128" r="3" fill="#F1E05A" /><text x="111" y="131.5" font-family='ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace' font-size="10" fill="#6e7887">JS 7%</text><circle cx="186" cy="128" r="3" fill="#3178C6" /><text x="193" y="131.5" font-family='ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace' font-size="10" fill="#6e7887">TS 6%</text>
   </g>
   <rect x="0.5" y="0.5" width="285" height="147" rx="20" fill="none" stroke="#262c36" stroke-width="1" />
 </svg>
